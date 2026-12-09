@@ -1,7 +1,7 @@
 # Newest first. date: free text shown as-is. link: optional (site path or URL)
 - date: Nov 2026
   title: "Extension course: Introduction to Robotic Perception"
-  text: Free 8-hour online course on sensors, localization and sensor fusion (in Portuguese). Enrollment is open for the first class (Feb–Mar 2027).
+  text: Free 8-hour online course on sensors, localization and sensor fusion (in Portuguese). Enrollment is open for the first class (Feb-Mar 2027).
   link: /cursos/percepcao-robotica/
 
 - date: 2026

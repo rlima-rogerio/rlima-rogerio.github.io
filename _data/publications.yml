@@ -4,7 +4,7 @@
   type: conference
   title: Control and Simulation of a Line-Follower Robot
   authors: J. H. M. Pereira, R. R. Lima and G. M. Freitas
-  venue: Brazilian Conference on Robotics (CROS), pp. 175–180
+  venue: Brazilian Conference on Robotics (CROS), pp. 175-180
 
 - year: 2025
   type: journal
@@ -17,20 +17,20 @@
   type: conference
   title: Semantics-Aware Path Planning for Quadrupedal Robots
   authors: R. R. Lima, L. Carvalho, A. Cid, L. G. D. de Barros, G. Pessin and G. M. Freitas
-  venue: IEEE International Conference on Advanced Robotics (ICAR), pp. 175–182
+  venue: IEEE International Conference on Advanced Robotics (ICAR), pp. 175-182
   video: https://youtu.be/aUx0T6vrANc
 
 - year: 2025
   type: conference
   title: Autonomous Mapping and Navigation Unit for Aerial Robots
   authors: J. Baião, D. Prado, L. Soares, G. Soares, A. Vangasse, G. Cruz, R. Lima, L. Pimenta, V. Gonçalves and G. Freitas
-  venue: IEEE International Conference on Advanced Robotics (ICAR), pp. 502–508
+  venue: IEEE International Conference on Advanced Robotics (ICAR), pp. 502-508
 
 - year: 2023
   type: journal
   title: Continuous Vector Fields for Precise Cable-Guided Landing of Tethered UAVs
   authors: R. R. Lima, B. Martinez Rocamora and G. A. S. Pereira
-  venue: IEEE Robotics and Automation Letters, 8(7), pp. 4370–4377
+  venue: IEEE Robotics and Automation Letters, 8(7), pp. 4370-4377
   doi: 10.1109/LRA.2023.3281940
   video: https://www.youtube.com/watch?v=nCo1yEIxcQY
 
@@ -63,21 +63,21 @@
   type: conference
   title: Drone Collision Detection and Classification using Proprioceptive Data
   authors: R. R. Lima and G. A. S. Pereira
-  venue: International Conference on Unmanned Aircraft Systems (ICUAS), pp. 562–569
+  venue: International Conference on Unmanned Aircraft Systems (ICUAS), pp. 562-569
   doi: 10.1109/ICUAS54217.2022.9836207
 
 - year: 2021
   type: conference
   title: On the Development of a Tether-based Drone Localization System
   authors: R. R. Lima and G. A. S. Pereira
-  venue: International Conference on Unmanned Aircraft Systems (ICUAS), pp. 195–201
+  venue: International Conference on Unmanned Aircraft Systems (ICUAS), pp. 195-201
   doi: 10.1109/ICUAS51884.2021.9476778
 
 - year: 2013
   type: conference
   title: On the Development of a Small Hand-held Multi-UAV Platform for Surveillance and Monitoring
   authors: G. S. C. Avellar, G. D. Thums, R. R. Lima, P. Iscold, L. A. B. Torres and G. A. S. Pereira
-  venue: International Conference on Unmanned Aircraft Systems (ICUAS), pp. 405–412
+  venue: International Conference on Unmanned Aircraft Systems (ICUAS), pp. 405-412
   doi: 10.1109/ICUAS.2013.6564715
 
 - year: 2013
@@ -97,7 +97,7 @@
   type: conference
   title: Performance Evaluation of Attitude Estimation Algorithms in the Design of an AHRS for Fixed Wing UAVs
   authors: R. R. Lima and L. A. B. Torres
-  venue: Brazilian Robotics Symposium and Latin American Robotics Symposium (SBR-LARS), pp. 255–260
+  venue: Brazilian Robotics Symposium and Latin American Robotics Symposium (SBR-LARS), pp. 255-260
   doi: 10.1109/SBR-LARS.2012.61
 
 - year: 2008
