@@ -3,41 +3,41 @@ current:
   - group: Graduate
     members:
       - name: Lucas Carvalho Gonçalves
-        role: Ph.D. (co-advised with Prof. Gustavo Freitas) · PPGEE/UFMG
+        role: Ph.D. (co-advised with Prof. Gustavo Freitas) - PPGEE/UFMG
         photo: lucas-goncalves.jpeg
 
   - group: Undergraduate research
     members:
       - name: Antônio Marcos Nogueira de Souza
-        role: Aerospace Eng. · CNPq scholarship · since 2025/2
+        role: Aerospace Eng. - CNPq scholarship - since 2025/2
       - name: Felipe Pereira Alves
-        role: Aerospace Eng. · Volunteer · since 2025/2
+        role: Aerospace Eng. - Volunteer - since 2025/2
         photo: felipe-alves.jpeg
       - name: José Nilson Silva Rocha
-        role: Aerospace Eng. · FAPEMIG scholarship · since 2025/2
+        role: Aerospace Eng. - FAPEMIG scholarship - since 2025/2
         photo: jose-rocha.jpeg
       - name: Wallace Magalhães Vieira
-        role: Electrical Eng. · Volunteer · since 2026/1
+        role: Electrical Eng. - Volunteer - since 2026/1
       - name: Débora Moreira Barbosa
-        role: Aerospace Eng. · Volunteer · since 2026/1
+        role: Aerospace Eng. - Volunteer - since 2026/1
         photo: debora-barbosa.jpeg
 
   - group: Capstone projects
     members:
       - name: Caius Vinicius Coelho Moreira de Souza
-        role: Control & Automation Eng. · Tail-sitter UAV modeling and simulation
+        role: Control & Automation Eng. - Tail-sitter UAV modeling and simulation
         photo: caius-souza.jpeg
 
   - group: Internships and teaching assistants
     members:
       - name: Guilherme de Paula Oliveira
-        role: Internship · Systems Eng.
+        role: Internship - Systems Eng.
       - name: Nathan Philippi Jesus de Paula
-        role: Internship · Control & Automation Eng.
+        role: Internship - Control & Automation Eng.
       - name: Álvaro Bruno Martins de Souza
-        role: Internship · Electrical Eng.
+        role: Internship - Electrical Eng.
       - name: Natan Inoue dos Reis
-        role: Teaching assistant · Electrical Eng.
+        role: Teaching assistant - Electrical Eng.
 
 # Former advisees, newest first
 alumni:
